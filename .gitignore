@@ -1,0 +1,14 @@
+Plaintext
+# Bỏ qua thư mục môi trường ảo
+venv/
+env/
+
+# Bỏ qua file rác của Python
+__pycache__/
+*.py[cod]
+
+# Bỏ qua cài đặt của VS Code (nếu có)
+.vscode/
+
+# Bỏ qua file hệ thống
+.DS_Store
