@@ -6,7 +6,7 @@ from camera import RTSPStream # Sử dụng class RTSP đã viết ở các bư�
 from face_engine import FaceEngine
 
 # Cấu hình
-RTSP_URL = "rtsp://admin:Mlah2026@@192.168.0.110:37777/path" 
+RTSP_URL = "rtsp://admin:Mlah2026@@192.168.0.110:37777/live" 
 THRESHOLD = 0.5 # Khoảng cách nhỏ hơn 0.5 là người quen
 MODEL_XML = "intel/face-reidentification-retail-0095/FP16/face-reidentification-retail-0095.xml"
 
